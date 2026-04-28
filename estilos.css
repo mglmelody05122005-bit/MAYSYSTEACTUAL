@@ -1,0 +1,111 @@
+body{
+    margin:0;
+    font-family: 'Arial';
+    background:#fdf7fc;
+}
+
+/* LOGIN */
+.login-body{
+    background: linear-gradient(rgba(255,255,255,.4),rgba(255,255,255,.4)),
+    url('https://img.freepik.com/free-vector/back-school-background_23-2149464866.jpg');
+    background-size: cover;
+}
+
+.login-box{
+    width:380px;
+    background:white;
+    padding:30px;
+    margin:80px auto;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0px 5px 20px rgba(0,0,0,.2);
+}
+
+input{
+    width:90%;
+    padding:12px;
+    margin:10px;
+    border-radius:10px;
+    border:1px solid #ddd;
+}
+
+button{
+    background:linear-gradient(to right,#ff8cc6,#9b59b6);
+    color:white;
+    border:none;
+    padding:12px 20px;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+/* MENU */
+.sidebar{
+    width:220px;
+    height:100vh;
+    position:fixed;
+    background:linear-gradient(#f7a8d8,#9b59b6);
+    color:white;
+    padding-top:20px;
+}
+
+.sidebar h2{
+    text-align:center;
+}
+
+.sidebar a{
+    display:block;
+    color:white;
+    text-decoration:none;
+    padding:15px;
+}
+
+.sidebar a:hover{
+    background:rgba(255,255,255,.2);
+}
+
+/* CONTENIDO */
+.content{
+    margin-left:230px;
+    padding:20px;
+}
+
+.card{
+    width:200px;
+    display:inline-block;
+    background:white;
+    padding:20px;
+    margin:10px;
+    border-radius:15px;
+    box-shadow:0px 4px 10px rgba(0,0,0,.1);
+}
+
+table{
+    width:100%;
+    background:white;
+    border-collapse:collapse;
+    margin-top:20px;
+}
+
+th{
+    background:#d291ff;
+    color:white;
+    padding:10px;
+}
+
+td{
+    padding:10px;
+    text-align:center;
+}
+
+.logout-box{
+    width:400px;
+    background:white;
+    margin:100px auto;
+    padding:30px;
+    border-radius:20px;
+    text-align:center;
+}
